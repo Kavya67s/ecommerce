@@ -1,0 +1,12 @@
+{
+  "name": "ecommerce",
+  "private": true,
+  "description": "MERN e-commerce platform: React client and Express API served together",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm --prefix client ci --include=dev && npm --prefix client run build && npm --prefix server ci",
+    "start": "npm --prefix server start"
+  }
+}
